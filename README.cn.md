@@ -37,7 +37,7 @@ x install openapi-tui
 
 ## 流行度
 
-- **Star**: 1,375 · **Fork**: 39 · **开放 issue**: 21 · **贡献者**: 9
+- **Star**: 1,375 · **Fork**: 40 · **开放 issue**: 21 · **贡献者**: 9
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install openapi-tui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 1 | 2 | 0 |
-| 360d | 2025-12-19 | 0 | 9 | 1 | 3 | 3 | 47 |
-| last720d | 2024-12-24 | 2 | 10 | 3 | 7 | 5 | 62 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 1 | 2 | 0 |
+| 360d | 2025-12-20 | 0 | 9 | 1 | 3 | 3 | 47 |
+| last720d | 2024-12-25 | 2 | 10 | 3 | 7 | 5 | 62 |
 
 ## Release 资产
 
@@ -71,17 +71,6 @@ x install openapi-tui
 | [openapi-tui-0.10.2-windows-x86_64.sha256](https://github.com/zaghaghi/openapi-tui/releases/download/0.10.2/openapi-tui-0.10.2-windows-x86_64.sha256) | 65 B | `native/win/x64` |
 | [openapi-tui-0.10.2-windows-x86_64.tar.gz](https://github.com/zaghaghi/openapi-tui/releases/download/0.10.2/openapi-tui-0.10.2-windows-x86_64.tar.gz) | 3.9 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/openapi-tui) 上共有 **15** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.10.2` | ✅ latest |
-| Homebrew | `0.10.2` | ✅ latest |
-| Nix unstable | `0.10.2` | ✅ latest |
-| Alpine edge | `0.9.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 openapi-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `openapi-tui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +80,4 @@ openapi-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:25:50Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:05:31Z._
